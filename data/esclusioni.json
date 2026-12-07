@@ -4,9 +4,12 @@
     "Arianna": ["Elena", "Giorgia"],
     "Giorgia": ["Elena", "Arianna"],
     "Elena": ["Giorgia", "Arianna"],
-    "Andrea": [],
+    "Andrea": ["Elisa"],
+	"Elisa": ["Andrea"]
     "Sofia": [],
     "Lisa": [],
     "Desiderio" : ["Anastasia"],
-    "Anastasia" : ["Desiderio"]
+    "Anastasia" : ["Desiderio"],
+	"Emanuele" : [],
+	"Samuele" : []
 }
