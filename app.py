@@ -312,7 +312,7 @@ def admin_reset():
     #with open(ESTRATTI_FILE, "w", encoding="utf-8") as f:
     #    json.dump({}, f)
     
-    db_set_estratto(estrattore, valore)
+    #db_set_estratto(estrattore, valore)
     db_reset_estrazioni()
 
     
